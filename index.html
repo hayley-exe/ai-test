@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BlockCraft Reviews — Video Game Reviews</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="logo">BlockCraft<br><span class="sub">Reviews</span></div>
+        <nav class="main-nav">
+            <a href="#reviews">Reviews</a>
+            <a href="#latest">Latest</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Pixel-Perfect Game Reviews</h1>
+            <p>Honest reviews with a Minecraft-inspired blocky aesthetic.</p>
+            <a class="cta" href="#reviews">Explore Reviews</a>
+        </section>
+
+        <section id="reviews" class="reviews-section">
+            <div class="controls">
+                <input id="search" type="search" placeholder="Search reviews...">
+                <select id="filter">
+                    <option value="all">All Platforms</option>
+                    <option>PC</option>
+                    <option>Console</option>
+                    <option>Mobile</option>
+                </select>
+            </div>
+
+            <div id="reviewsGrid" class="reviews-grid">
+                <!-- Sample review cards (generated in HTML for easy editing) -->
+                <article class="card">
+                    <div class="thumb blocky" style="background:#8fbf3f"> </div>
+                    <div class="card-body">
+                        <h3 class="title">MineFrontiers</h3>
+                        <p class="excerpt">A cozy survival-meets-exploration game with blocky charm.</p>
+                        <div class="meta">
+                            <span class="rating">9.0</span>
+                            <span class="tag">PC</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="thumb blocky" style="background:#b07f2f"> </div>
+                    <div class="card-body">
+                        <h3 class="title">Creeper Quest</h3>
+                        <p class="excerpt">An action-adventure that leans into large-scale building and chaos.</p>
+                        <div class="meta">
+                            <span class="rating">8.3</span>
+                            <span class="tag">Console</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="thumb blocky" style="background:#3f7fbf"> </div>
+                    <div class="card-body">
+                        <h3 class="title">Block Runner</h3>
+                        <p class="excerpt">A mobile runner with pixel-perfect jumps and retro vibes.</p>
+                        <div class="meta">
+                            <span class="rating">7.6</span>
+                            <span class="tag">Mobile</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2>About BlockCraft Reviews</h2>
+            <p>We write honest, readable reviews with a love for block-based aesthetics and gameplay.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> BlockCraft Reviews — Built with blocks and bytes.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
